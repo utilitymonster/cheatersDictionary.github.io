@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html>
 <head>
     <title>Privacy Policy - Cheater's Dictionary</title>
@@ -39,8 +38,5 @@
     
     <h2>Data Deletion</h2>
     <p>Delete the app to delete all data. We don't have any copies.</p>
-    
-    <h2>Contact</h2>
-    <p>Questions? Email: [your email]</p>
 </body>
 </html>
